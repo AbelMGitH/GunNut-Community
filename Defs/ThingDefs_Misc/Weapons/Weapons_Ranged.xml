@@ -22,6 +22,7 @@
     <defName>HRK_SRTwentyFive</defName>
     <label>KAC M110</label>
     <description>Designed for rapid follow-up shots, this rifle is slightly less accurate than Bolt Action Sniper designs, but the addition of a suppressor ensures this rifle found a place in the armories of anyone who wanted to be a little more discrete.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_SRTwentyFive</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -114,6 +115,7 @@
     <defName>HRK_GalilACE</defName>
     <label>Galil ACE</label>
     <description>A departure from the bulky but sturdy construction of other Battle Rifles, this rifle is easier to use and more mobile, but sacrifices some of its range and accuracy. The larger caliber round is a large benefit for mid-range combat.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_GalilACE</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -461,6 +463,7 @@
     <defName>HRK_M2HB</defName>
     <label>Hand-held M2HB</label>
     <description>Traditionally a weapon used in static emplacements and mounted to vehicles, this version has been outfitted to be fired while carried. Doesn't mean it's easy, though.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_M2HB</texPath>
       <graphicClass>Graphic_Single</graphicClass>
